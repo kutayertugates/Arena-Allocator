@@ -33,9 +33,6 @@ arena/
 │   └── arena.c          Implementation
 ├── examples/
 │   └── example.c         Usage demo
-├── test/                (reserved for unit tests)
-├── .clang-format         ClangFormat style
-├── .clangd               Clangd configuration
 └── README.md
 ```
 
